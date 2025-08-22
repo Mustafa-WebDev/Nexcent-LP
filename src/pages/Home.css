@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.read-more-cards-container{
+    max-width: 300px;
+}
+
+.read-more-cards-container img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.readMore-position-div{
+    position: relative;
+    padding: 10px;
+    text-align: center;
+    width: 80%;
+    height: max-content;
+    /* background: gray; */
+    border-radius: 10px;
+    bottom: 50px;
+    left: 30px;
+}
+
+footer{
+    background-color: rgb(37, 150, 190);
+}
